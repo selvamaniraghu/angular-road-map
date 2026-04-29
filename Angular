@@ -142,26 +142,7 @@ Angular
 	12. Real Interview Coding Questions
 
 		1. Create a Custom Pipe
-
-			@Pipe({
-			  name: 'capitalize'
-			})
-			export class CapitalizePipe {
-			  transform(value: string) {
-			    return value.toUpperCase();
-			  }
-			}
-
 		2. Create a Custom Directive
-
-			@Directive({
-			  selector: '[highlight]'
-			})
-			export class HighlightDirective {
-			 constructor(el: ElementRef) {
-			   el.nativeElement.style.background = 'yellow';
-			 }
-			}
 
 	13. Angular Interview Questions (Very Common)
 
@@ -169,10 +150,6 @@ Angular
 		- Difference between AngularJS and Angular
 		- What is TypeScript?
 		- What is a decorator?
-		- What are lifecycle hooks?
-		- What is lazy loading?
-		- What is RxJS?
-		- Observable vs Promise
 		- What is Change Detection?
 		- What is Zone.js? 
 
@@ -181,12 +158,8 @@ Angular
 		How would you design a scalable Angular application?
 
 			- Feature modules
-			- Lazy loading
 			- Shared module
 			- Core module
-			- State management
-			- Interceptors
-			- Guards
 
 	15. Fullstack developer questions
 

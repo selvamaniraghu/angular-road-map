@@ -1,0 +1,69 @@
+Angular Forms
+
+	- Angular Forms are used to handle user input, validation, and form submission in an application.
+
+	- Angular forms are used to manage user input and validation. There are two types: template-driven forms, which are simple and defined in HTML, and reactive forms, which are more powerful and defined in TypeScript using FormGroup and FormControl.
+
+	=> Types of Angular Forms
+
+		1. Template-Driven Forms
+
+			- Forms are created using HTML template with directives like ngModel.
+
+			Example: <input [(ngModel)]="name" name="name">
+
+			=> Key Points:
+				
+				- Simple and easy
+				- Logic in HTML
+				- Suitable for small forms
+
+		2. Reactive Forms (Most Important)
+
+			- Forms are defined in TypeScript using FormGroup and FormControl.
+
+			Example:
+
+				form = new FormGroup({
+				  name: new FormControl('')
+				});
+
+				<input [formControl]="form.get('name')">
+
+			Key Points:
+				
+				- More control
+				- Scalable
+				- Better for complex forms
+
+	=> Template vs Reactive (Very Important)
+
+		| Feature    | Template    | Reactive  |
+		| ---------- | ----------- | --------- |
+		| Approach   | HTML-driven | TS-driven |
+		| Complexity | Simple      | Complex   |
+		| Validation | Limited     | Powerful  |
+		| Testing    | Hard        | Easy      |
+
+	=> Validation Example
+
+		name = new FormControl('', Validators.required);
+
+	=> Quick Tip
+
+		Template → simple forms
+		Reactive → complex, dynamic forms
+
+	=> Common Follow-Up Questions
+
+		1. Why reactive forms are preferred?
+
+			- Better scalability, validation, and testability.
+
+		2. What is FormGroup?
+
+			- A collection of form controls.
+
+		3. What is FormControl?
+
+			- Represents a single input field.

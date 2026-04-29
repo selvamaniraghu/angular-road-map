@@ -60,6 +60,17 @@ Angular problem
 
 			Usage: {{ text | truncate:15 }}
 
+		Problem: Create a Custom Pipe
+
+			@Pipe({
+			  name: 'capitalize'
+			})
+			export class CapitalizePipe {
+			  transform(value: string) {
+			    return value.toUpperCase();
+			  }
+			}
+
 	5. Custom Directive (Highlight on Hover)
 
 		Problem: Highlight text on hover.
@@ -78,6 +89,17 @@ Angular problem
 			  @HostListener('mouseleave') onLeave() {
 			    this.el.nativeElement.style.backgroundColor = 'transparent';
 			  }
+			}
+
+		Problem: Create a Custom Directive
+
+			@Directive({
+			  selector: '[highlight]'
+			})
+			export class HighlightDirective {
+			 constructor(el: ElementRef) {
+			   el.nativeElement.style.background = 'yellow';
+			 }
 			}
 
 	6. HTTP Interceptor (JWT Token)
