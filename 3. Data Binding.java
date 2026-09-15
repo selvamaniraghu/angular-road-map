@@ -2,7 +2,8 @@ Data Binding
 
 	- Data binding is a mechanism that connects the component (TypeScript) with the template (HTML), allowing data to flow between them.
 
-	- Data binding in Angular is a way to synchronize data between the component and the view. It supports one-way binding like interpolation and property binding, event binding from view to component, and two-way binding using ngModel.
+	- Data binding in Angular is a way to synchronize data between the component and the view. 
+	It supports one-way binding like interpolation and property binding, event binding from view to component, and two-way binding using ngModel.
 
 	=> Types of Data Binding (4 Types)
 

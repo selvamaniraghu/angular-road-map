@@ -1,8 +1,8 @@
 Angular Architecture
 
-	- Angular follows a component-based architecture where the application is built using components, modules, and services. Components control the UI, services handle business logic and API calls, and modules organize the application. Angular uses dependency injection to manage dependencies and routing for navigation, making it scalable and maintainable.
-
-	- Angular architecture is component-based, where components handle UI, services manage logic, and modules organize the application using dependency injection and routing.
+	- Angular follows a component-based architecture where the application is built using components, modules, and services. 
+	Components control the UI, services handle business logic and API calls, and modules organize the application. 
+	Angular uses dependency injection to manage dependencies and routing for navigation, making it scalable and maintainable.
 
 	=> High-Level Flow
 
@@ -115,6 +115,7 @@ Angular Architecture
 			- Transform data in UI
 
 	=> Step-by-step:
+	
 		- User interacts with UI
 		- Component handles event
 		- Component calls Service

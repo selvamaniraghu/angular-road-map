@@ -4,7 +4,7 @@ Angular Performance
 
 		- AOT (Ahead-Of-Time) compilation is the process of compiling Angular templates and code at build time instead of runtime.
 
-		- AOT (Ahead-of-Time) compilation in Angular compiles templates and components during the build process instead of at runtime. This improves performance, reduces bundle size, and detects errors early before the application runs.
+		- This improves performance, reduces bundle size, and detects errors early before the application runs.
 
 		=> Simple Idea
 
@@ -54,16 +54,7 @@ Angular Performance
 
 		- Tree shaking is a process that removes unused code from the final bundle, making the application smaller and faster.
 
-		- Tree shaking is a build optimization technique that removes unused code from the final bundle. Angular uses it during production builds to reduce bundle size and improve application performance.
-
 		- Tree shaking = removing unused code.
-
-		=> Simple Idea
-
-			👉 Imagine your app imports many functions
-			👉 But uses only a few
-
-			- Tree shaking removes the unused parts ("dead code")
 
 		=> Why It’s Important
 

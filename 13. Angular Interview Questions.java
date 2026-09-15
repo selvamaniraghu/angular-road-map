@@ -6,7 +6,8 @@ Angular Interview Questions
 
 	2. Difference between AngularJS and Angular
 
-		- AngularJS is the first version of Angular built with JavaScript and follows MVC architecture, whereas Angular is a complete rewrite using TypeScript with a component-based architecture, better performance, and modern features.
+		- AngularJS is the first version of Angular built with JavaScript and follows MVC architecture, 
+		whereas Angular is a complete rewrite using TypeScript with a component-based architecture, better performance, and modern features.
 
 		| Feature              | AngularJS  | Angular             |
 		| -------------------- | ---------- | ------------------- |
@@ -25,7 +26,8 @@ Angular Interview Questions
 
 	4. What is a decorator?
 
-		- A decorator in Angular is a function that adds metadata to classes or their members. It is used by Angular to identify and configure components, services, modules, and other elements.
+		- A decorator in Angular is a function that adds metadata to classes or their members. 
+		It is used by Angular to identify and configure components, services, modules, and other elements.
 
 			@Component → defines a component
 			@NgModule → defines a module

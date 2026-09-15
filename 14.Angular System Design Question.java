@@ -4,7 +4,7 @@ Angular System Design Question
 
 		- Feature modules are Angular modules used to organize related components, services, and functionality into a specific feature of the application.
 
-		- Feature modules in Angular are used to group related functionality into a separate module, making the application more organized, scalable, and easier to maintain. They can also be lazy-loaded to improve performance.
+		- They can also be lazy-loaded to improve performance.
 
 		- Feature module = module for a specific feature.
 
@@ -47,16 +47,11 @@ Angular System Design Question
 
 			- Loading modules only when required.
 
-		Difference between feature and shared module?
-
-			Feature → specific functionality
-			Shared → reusable across app
-
 	=> Shared module
 
 		- A shared module is an Angular module used to store reusable components, directives, and pipes that can be used across multiple modules.
 
-		- A shared module in Angular is used to group reusable components, directives, and pipes so they can be used across multiple modules, helping reduce code duplication and improve maintainability.
+		- It help to reduce code duplication and improve maintainability.
 
 		- Shared module = reusable UI components.
 
@@ -90,16 +85,11 @@ Angular System Design Question
 
 			- It may create multiple instances instead of singleton.
 
-		Difference between shared and core module?
-
-			Shared → reusable UI
-			Core → singleton services
-
 	=> Core module
 
 		- A core module is an Angular module used to store singleton services and global configurations that are used across the entire application.
 
-		- A core module in Angular is used to store singleton services and global functionality that should be loaded only once in the application. It is typically imported in the root module to ensure a single instance of services.
+		- It is typically imported in the root module to ensure a single instance of services.
 
 		- Core module = singleton services used app-wide.
 

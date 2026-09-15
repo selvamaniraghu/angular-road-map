@@ -4,7 +4,7 @@ Angular HTTP Client
 
 		- HTTP Interceptors are used to intercept and modify HTTP requests and responses globally before they are handled by the application.
 
-		- HTTP Interceptors in Angular are used to intercept and modify HTTP requests and responses globally. They are commonly used for adding authentication tokens, handling errors, and logging API calls.
+		- They are commonly used for adding authentication tokens, handling errors, and logging API calls.
 
 		=> Simple Idea
 
@@ -69,7 +69,8 @@ Angular HTTP Client
 
 		- Error handling in Angular is the process of detecting, managing, and responding to errors in an application, especially during API calls and runtime.
 
-		- Angular error handling is used to manage errors at different levels such as HTTP errors using catchError, global errors using ErrorHandler, and interceptor-based error handling for API calls. It helps improve user experience and application stability.
+		- Angular error handling is used to manage errors at different levels such as HTTP errors using catchError, 
+		global errors using ErrorHandler, and interceptor-based error handling for API calls. It helps improve user experience and application stability.
 
 		=> Types of Error Handling
 
@@ -146,8 +147,6 @@ Angular HTTP Client
 
 		- Retry is an RxJS operator used to automatically re-execute a failed observable (like an API call) a specified number of times.
 
-		- Retry is an RxJS operator used to automatically retry a failed observable, such as an HTTP request, a specified number of times before throwing an error.
-
 		=> Simple Idea
 
 			👉 API fails
@@ -203,7 +202,7 @@ Angular HTTP Client
 
 		- Token injection is the process of automatically attaching an authentication token (like JWT) to every HTTP request sent from the Angular application.
 
-		- Token injection in Angular is the process of attaching an authentication token, usually a JWT, to HTTP requests using an HTTP interceptor. This ensures secure communication with backend APIs without manually adding tokens to each request.
+		- This ensures secure communication with backend APIs without manually adding tokens to each request.
 
 		- Token injection = automatically adding JWT to API requests.
 

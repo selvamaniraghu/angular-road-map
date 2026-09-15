@@ -1,7 +1,5 @@
 Angular Services & Dependency Injection
 
-	- Services in Angular are used to handle business logic and share data across components. Dependency Injection is a mechanism through which Angular provides these services automatically to components, improving reusability and maintainability.
-
 	=> Angular Services
 
 		- A service is a class used to handle business logic, API calls, and data sharing across components.

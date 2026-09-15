@@ -9,21 +9,25 @@ Angular problem
 
 				searchControl = new FormControl();
 
-				ngOnInit() {
-				  this.searchControl.valueChanges.pipe(
-				    debounceTime(300),
-				    distinctUntilChanged(),
-				    switchMap(value => this.api.search(value))
-				  ).subscribe(res => {
-				    this.results = res;
-				  });
+				ngOnInit(): void {
+				    this.searchControl.valueChanges
+				      .pipe(
+				        debounceTime(500),
+				        distinctUntilChanged(),
+				        filter(value => !!value && value.trim().length > 0),
+				        switchMap(value =>
+				          this.customerService.searchCustomers(value!.trim())
+				        )
+				      )
+				      .subscribe(response => {
+				        this.customers = response;
+				    });
 				}
 
-			What Interviewer Checks
-
-				- RxJS knowledge
-				- Performance optimization
-				- switchMap vs mergeMap
+			-> debounceTime(500) → wait until the user stops typing
+			-> distinctUntilChanged() → don't call if the value hasn't changed
+			-> switchMap() → cancel the previous API request when a new search starts
+			-> filter() → ignore empty searches
 
 	2. Parent → Child Communication
 
@@ -32,8 +36,6 @@ Angular problem
 			Parent HTML: <app-child [data]="parentData"></app-child>
 
 			Child TS: @Input() data: string;
-
-			What happens when data changes?
 
 	3. Child → Parent Communication
 
@@ -51,6 +53,8 @@ Angular problem
 
 		Problem: Create a pipe that truncates text.
 
+			ng generate pipe pipe-name
+
 			@Pipe({ name: 'truncate' })
 			export class TruncatePipe {
 			  transform(value: string, limit: number = 10) {
@@ -62,9 +66,7 @@ Angular problem
 
 		Problem: Create a Custom Pipe
 
-			@Pipe({
-			  name: 'capitalize'
-			})
+			@Pipe({name: 'capitalize'})
 			export class CapitalizePipe {
 			  transform(value: string) {
 			    return value.toUpperCase();
@@ -74,6 +76,8 @@ Angular problem
 	5. Custom Directive (Highlight on Hover)
 
 		Problem: Highlight text on hover.
+
+			ng generate directive directive-name
 
 			@Directive({
 			  selector: '[appHighlight]'
@@ -93,9 +97,7 @@ Angular problem
 
 		Problem: Create a Custom Directive
 
-			@Directive({
-			  selector: '[highlight]'
-			})
+			@Directive({selector: '[highlight]'})
 			export class HighlightDirective {
 			 constructor(el: ElementRef) {
 			   el.nativeElement.style.background = 'yellow';
@@ -103,6 +105,8 @@ Angular problem
 			}
 
 	6. HTTP Interceptor (JWT Token)
+
+		ng generate interceptor auth
 
 		Problem: Attach token to every API request.
 
@@ -114,7 +118,7 @@ Angular problem
 
 			    const cloned = req.clone({
 			      setHeaders: { Authorization: `Bearer ${token}` }
-			    });
+			    });	
 
 			    return next.handle(cloned);
 			  }
@@ -222,5 +226,4 @@ Angular problem
 			- Add task
 			- Delete task
 			- Mark complete
-			- Persist in localStorage		
-
+			- Persist in localStorage

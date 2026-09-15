@@ -4,19 +4,9 @@ Advanced Angular Topics
 
 		- Standalone components are Angular components that do not require an NgModule and can work independently.
 
-		- Standalone components in Angular are components that can work independently without being declared in an NgModule. They simplify application structure, improve lazy loading, and make Angular applications more modular and maintainable.
+		- They simplify application structure, improve lazy loading, and make Angular applications more modular and maintainable.
 
-		- Standalone component = component without module.
-
-		=> Simple Idea
-
-			👉 Earlier:
-
-			Every component must be declared in a module
-
-			👉 Now:
-
-			Component can be standalone and self-contained		
+		- Standalone component = component without module.	
 
 		=> Example:
 
@@ -34,13 +24,6 @@ Advanced Angular Topics
 
 			- No need for AppModule
 
-		=> Key Features
-			
-			- No NgModule needed
-			- Better code organization
-			- Easier lazy loading
-			- Improved performance
-
 		=> Importing Dependencies
 
 			@Component({
@@ -48,23 +31,11 @@ Advanced Angular Topics
 			  imports: [CommonModule]
 			})
 
-		=> Why introduced?
-
-			- To reduce complexity of modules and simplify Angular architecture.
-
-		=> Can we mix standalone and module-based?
-
-			- Yes
-
-		=> Advantage over modules?
-
-			- Less boilerplate, easier scalability.
-
 	=> Signals
 
 		- Signals are a reactive state management feature in Angular that automatically tracks changes and updates the UI when data changes.
 
-		- Signals in Angular are a reactive state management feature that automatically tracks dependencies and updates the UI when data changes. They provide a simpler and more efficient alternative to traditional change detection and are useful for managing local component state.
+		- They provide a simpler and more efficient alternative to traditional change detection and are useful for managing local component state.
 
 		- Signals = reactive state with automatic UI updates.
 
@@ -106,33 +77,11 @@ Advanced Angular Topics
 			- Better performance
 			- Fine-grained reactivity
 
-		=> Signals vs RxJS
-
-			| Feature        | Signals | RxJS          |
-			| -------------- | ------- | ------------- |
-			| Use case       | State   | Async streams |
-			| Complexity     | Simple  | Complex       |
-			| Learning curve | Easy    | Hard          |
-
-		=> Signals vs BehaviorSubject
-
-			- Signals are simpler and built into Angular, while BehaviorSubject is part of RxJS.
-
-		=> Do signals replace RxJS?
-
-			- No, they complement it (RxJS still used for async operations).
-
-		=> Why signals improve performance?
-
-			- Fine-grained updates instead of full change detection cycle.
-
 	=> NgRx / state management
 
 		- NgRx is a state management library for Angular that uses Redux pattern + RxJS to manage application state in a predictable way.
 
-		- NgRx is a state management library in Angular based on the Redux pattern. It uses a centralized store to manage application state, with actions to describe events, reducers to update state, effects for side effects like API calls, and selectors to retrieve data.
-
-		- NgRx = centralized state management using Redux + RxJS.
+		- It uses a centralized store to manage application state, with actions to describe events, reducers to update state, effects for side effects like API calls, and selectors to retrieve data.
 
 		Simple Idea:
 
@@ -212,11 +161,8 @@ Advanced Angular Topics
 
 	=> Module Federation
 
-		- Module Federation is a technique that allows multiple Angular applications to share and load modules dynamically at runtime.
-
-		- Module Federation is a Webpack feature used in Angular to build micro frontends by allowing different applications to share and load modules dynamically at runtime. It enables independent deployment and better scalability.
-
-		- Module Federation = load modules from other apps at runtime.
+		- Module Federation is a Webpack feature used in Angular to build micro frontends by allowing different applications to share and load modules dynamically at runtime. 
+		It enables independent deployment and better scalability.
 
 		Simple Idea:
 
@@ -260,10 +206,6 @@ Advanced Angular Topics
 			- Faster development
 			- Scalable applications
 
-		What is micro frontend?
-
-			- Splitting frontend into multiple independent apps.
-
 		Difference between lazy loading and module federation?
 
 			- Lazy loading → within same app
@@ -275,25 +217,14 @@ Advanced Angular Topics
 
 	=> Micro frontend
 
-		- Micro frontend is an architecture where a frontend application is split into smaller, independent applications that work together as a single UI.
-
-		- Micro frontend is an architectural approach where a large frontend application is divided into smaller, independently developed and deployed applications that are combined to form a single user interface.
+		- Micro frontend is an architectural approach where a large frontend application is divided into smaller, 
+		independently developed and deployed applications that are combined to form a single user interface.
 
 		Simple Idea:
 
 			👉 Instead of one big frontend
 			👉 Break into smaller apps (like modules)
 			👉 Each team manages its own part
-
-		Example:
-
-			👉 E-commerce app:
-
-				🏠 Home → App 1
-				🛒 Cart → App 2
-				👤 Profile → App 3
-
-			👉 All combined into one UI
 
 		How It Works:
 
@@ -340,9 +271,8 @@ Advanced Angular Topics
 
 	=> SSR (Angular Universal)
 
-		- SSR (Server-Side Rendering) is a technique where Angular renders the application on the server instead of the browser and sends fully rendered HTML to the client.
-
-		- SSR in Angular is a technique where the application is rendered on the server using Angular Universal and sent as fully rendered HTML to the browser. It improves performance, SEO, and initial load time.
+		- SSR in Angular is a technique where the application is rendered on the server using Angular Universal and sent as fully rendered HTML to the browser. 
+		It improves performance, SEO, and initial load time.
 
 		- SSR = render Angular app on server instead of browser.
 
@@ -360,7 +290,9 @@ Advanced Angular Topics
 
 		Angular Universal:
 
-			- Angular Universal is a framework for server-side rendering (SSR) in the Angular ecosystem. It allows Angular applications—normally executed in the browser—to be rendered on a server, generating static HTML pages before the client JavaScript loads. This improves performance, search engine optimization (SEO), and perceived load times for users on slower networks.
+			- Angular Universal is a framework for server-side rendering (SSR) in the Angular ecosystem. 
+			It allows Angular applications—normally executed in the browser—to be rendered on a server, generating static HTML pages before the client JavaScript loads. 
+			This improves performance, search engine optimization (SEO), and perceived load times for users on slower networks.
 
 			Key facts:
 
@@ -372,19 +304,28 @@ Advanced Angular Topics
 
 			How it works:
 
-				Angular Universal runs an Angular application in a server environment using the `@angular/platform-server` package. When a user requests a page, the server executes the Angular app and produces pre-rendered HTML, which is sent to the browser. Once the client bundles load, Angular hydrates the static markup into a fully interactive single-page application. This approach combines fast initial rendering with dynamic client-side behavior.
+				Angular Universal runs an Angular application in a server environment using the `@angular/platform-server` package. 
+				When a user requests a page, the server executes the Angular app and produces pre-rendered HTML, which is sent to the browser. 
+				Once the client bundles load, Angular hydrates the static markup into a fully interactive single-page application. 
+				This approach combines fast initial rendering with dynamic client-side behavior.
 
 			Benefits and use cases:
 
-				Server-side rendering via Angular Universal enhances SEO by delivering crawlable HTML content and improves first-contentful-paint (FCP) metrics. It is particularly effective for public-facing web applications that rely on discoverability and shareability—such as e-commerce, media, or marketing sites. Enterprise teams also use it to optimize performance on low-powered or mobile devices and to support progressive web app (PWA) architectures.
+				Server-side rendering via Angular Universal enhances SEO by delivering crawlable HTML content and improves first-contentful-paint (FCP) metrics. 
+				It is particularly effective for public-facing web applications that rely on discoverability and shareability—such as e-commerce, media, or marketing sites. 
+				Enterprise teams also use it to optimize performance on low-powered or mobile devices and to support progressive web app (PWA) architectures.
 
 			Framework integration and evolution:
 
-				Originally a standalone package (`@nguniversal/express-engine`), Angular Universal has been absorbed into the Angular CLI starting from version 17. Its functionality—server-side rendering and build-time prerendering—is now directly available via the `@angular/ssr` package, simplifying setup and configuration for developers. Existing Universal projects remain supported under long-term support (LTS) versions but are transitioning to the integrated CLI tooling.
+				Originally a standalone package (`@nguniversal/express-engine`), Angular Universal has been absorbed into the Angular CLI starting from version 17. 
+				Its functionality—server-side rendering and build-time prerendering—is now directly available via the `@angular/ssr` package, 
+				simplifying setup and configuration for developers. Existing Universal projects remain supported under long-term support (LTS) versions 
+				but are transitioning to the integrated CLI tooling.
 
 			Typical setup:
 
-				Developers enable Universal support using Angular CLI commands such as `ng add @angular/ssr`, which generates files like `server.ts`, `app.server.module.ts`, and build targets in `angular.json`. The default Express-based server can be customized or replaced with other frameworks as long as they invoke Angular’s `renderModule()` API.
+				Developers enable Universal support using Angular CLI commands such as `ng add @angular/ssr`, which generates files like `server.ts`, `app.server.module.ts`, 
+				and build targets in `angular.json`. The default Express-based server can be customized or replaced with other frameworks as long as they invoke Angular’s `renderModule()` API.
 
 		Flow:
 

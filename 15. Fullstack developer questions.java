@@ -4,7 +4,7 @@ Fullstack developer questions
 
 		- Angular (frontend) communicates with Spring Boot (backend) using REST APIs over HTTP to build full-stack applications.
 
-		- Angular and Spring Boot are integrated using REST APIs where Angular acts as the frontend and communicates with the Spring Boot backend using HTTP requests. The backend processes the request and returns JSON responses, which Angular uses to update the UI.
+		- The backend processes the request and returns JSON responses, which Angular uses to update the UI.
 
 		Simple Architecture:
 
@@ -147,7 +147,8 @@ Fullstack developer questions
 
 		- API error handling is the process of capturing and managing errors from HTTP requests to ensure a smooth user experience.
 
-		- API error handling in Angular is done using RxJS operators like catchError to handle HTTP errors, along with interceptors for global error handling. It helps manage errors, show user-friendly messages, and maintain application stability.
+		- API error handling in Angular is done using RxJS operators like catchError to handle HTTP errors, along with interceptors for global error handling. 
+		It helps manage errors, show user-friendly messages, and maintain application stability.
 
 		- API error handling = catching and managing HTTP errors.
 
@@ -211,7 +212,8 @@ Fullstack developer questions
 
 		- Performance optimization in Angular is the process of improving application speed, reducing load time, and minimizing unnecessary re-renders.
 
-		- Angular performance optimization involves techniques like using OnPush change detection, trackBy in ngFor, lazy loading modules, AOT compilation, tree shaking, and optimizing API calls using RxJS. These help reduce unnecessary rendering and improve application speed.
+		- Angular performance optimization involves techniques like using OnPush change detection, trackBy in ngFor, lazy loading modules, AOT compilation, tree shaking, 
+		and optimizing API calls using RxJS. These help reduce unnecessary rendering and improve application speed.
 
 		- Optimize Angular by reducing re-renders and bundle size.
 

@@ -139,7 +139,7 @@ Angular
 			- Micro frontend
 			- SSR (Angular Universal)
 
-	12. Real Interview Coding Questions
+	12. Angular Problems
 
 		1. Create a Custom Pipe
 		2. Create a Custom Directive
@@ -151,7 +151,7 @@ Angular
 		- What is TypeScript?
 		- What is a decorator?
 		- What is Change Detection?
-		- What is Zone.js? 
+		- What is Zone.js?
 
 	14. Angular System Design Question (Very Common Now)
 

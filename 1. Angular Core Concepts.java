@@ -2,7 +2,8 @@ Angular Core Concepts (Must Prepare)
 
 	1. What is a component in Angular?
 
-		- A component is the core building block of Angular applications. It consists of a TypeScript class for logic, an HTML template for the view, and CSS for styling. Components control a part of the UI and are defined using the @Component decorator.
+		- A component is the core building block of Angular applications. It consists of a TypeScript class for logic, an HTML template for the view, and CSS for styling. 
+		Components control a part of the UI and are defined using the @Component decorator.
 
 		=> Structure of a Component
 
@@ -22,21 +23,11 @@ Angular Core Concepts (Must Prepare)
 
 	2. Difference between Component vs Directive
 
-		- A component is a special type of directive that has its own template and is used to build UI, whereas directives are used to modify the behavior or structure of existing DOM elements. Components are used as HTML elements, while directives are applied as attributes.
-
-		- Component → A directive with a template (UI)
-		- Directive → Used to modify behavior or structure of existing elements
+		- A component is a special type of directive that has its own template and is used to build UI, 
+		whereas directives are used to modify the behavior or structure of existing DOM elements. 
+		Components are used as HTML elements, while directives are applied as attributes.
 
 		Key Differences
-
-			| Feature   | Component               | Directive                  |
-			| --------- | ----------------------- | -------------------------- |
-			| Purpose   | Build UI (view)         | Modify behavior or DOM     |
-			| Template  | ✅ Has HTML template    | ❌ No template            |
-			| Usage     | `<app-user></app-user>` | `<div appHighlight></div>` |
-			| Decorator | `@Component`            | `@Directive`               |
-			| Types     | Only one type           | 3 types                    |
-			| Styling   | Has CSS                 | No own view                |
 
 			- Every component is internally a directive
 			- Directives don’t have a view
@@ -44,7 +35,9 @@ Angular Core Concepts (Must Prepare)
 
 	3. Lifecycle hooks
 
-		- Lifecycle hooks are methods provided by Angular that allow us to tap into different stages of a component’s life, such as creation, initialization, change detection, view rendering, and destruction. Common hooks include ngOnInit for initialization, ngOnChanges for input changes, ngAfterViewInit for accessing the DOM, and ngOnDestroy for cleanup.
+		- Lifecycle hooks are methods provided by Angular that allow us to tap into different stages of a component’s life, 
+		such as creation, initialization, change detection, view rendering, and destruction. 
+		Common hooks include ngOnInit for initialization, ngOnChanges for input changes, ngAfterViewInit for accessing the DOM, and ngOnDestroy for cleanup.
 
 		=> Why They Matter
 
